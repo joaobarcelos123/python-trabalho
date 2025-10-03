@@ -1,0 +1,34 @@
+# 1. Armazenar os preços de cada categoria de produto
+
+precos = {
+    "Eletrônicos": 1200.00,
+    "Livros": 45.00,
+    "Itens de Decoração": 80.00
+}
+
+# Quantidades compradas por Maria
+# 2 eletrônicos, 3 livros e 1 item de decoração
+quantidades = {
+    "Eletrônicos": 2,
+    "Livros": 3,
+    "Itens de Decoração": 1
+}
+
+# 2. Calcular o custo total da compra de Maria
+
+# Cálculo do custo para cada categoria
+custo_eletronicos = precos["Eletrônicos"] * quantidades["Eletrônicos"]  # 1200.00 * 2 = 2400.00
+custo_livros = precos["Livros"] * quantidades["Livros"]                # 45.00 * 3 = 135.00
+custo_decoracao = precos["Itens de Decoração"] * quantidades["Itens de Decoração"] # 80.00 * 1 = 80.00
+
+# Custo total é a soma dos custos de cada categoria
+custo_total = custo_eletronicos + custo_livros + custo_decoracao
+
+# 3. Mostrar na tela o valor final que Maria deve pagar
+print("--- Detalhes da Compra ---")
+print(f"Eletrônicos: {quantidades['Eletrônicos']} x R$ {precos['Eletrônicos']:.2f} = R$ {custo_eletronicos:.2f}")
+print(f"Livros: {quantidades['Livros']} x R$ {precos['Livros']:.2f} = R$ {custo_livros:.2f}")
+print(f"Itens de Decoração: {quantidades['Itens de Decoração']} x R$ {precos['Itens de Decoração']:.2f} = R$ {custo_decoracao:.2f}")
+print("---------------------------")
+print(f"Valor Total da Compra: R$ {custo_total:.2f}")
+print("---------------------------")
